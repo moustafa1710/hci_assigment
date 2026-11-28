@@ -7,7 +7,7 @@ import { UsersService } from '../users.service';
   templateUrl: './register.component.html'
 })
 export class RegisterComponent implements OnInit {
-  public formdata: FormGroup;
+  public formdata!: FormGroup;
   public errorMessage: string = '';
 
   constructor(private fb: FormBuilder, private usersService: UsersService) {}
